@@ -11,14 +11,14 @@ export const Navbar = () => {
             <div className="flex items-center justify-between h-16">
               <div className="flex items-center justify-center">
                 {/* music monitor logo */}
-                {/* <Image
+                <Image
                   className="bg-blue"
                   height={100}
                   width={300}
                   sizes="(max-width: 768px) 100vw, 33vw"
                   src={musicMonitorSVG}
                   alt="Music Monitor logo"
-                /> */}
+                />
               </div>
               <div className="flex-shrink-0 text-slate-950 justify between">
                 <div>{/* Theme button */}</div>
